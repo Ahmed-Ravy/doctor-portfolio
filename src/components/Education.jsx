@@ -8,8 +8,8 @@ const educationData = [
     institution: "Marks Medical College",
     period: "Passing Year: 2024",
     description:
-  "Completed clinical rotations in Medicine (19 weeks), Surgery (19 weeks), and Obstetrics & Gynaecology (14 weeks).",
-   icon: "01",
+      "Completed clinical rotations in Medicine (19 weeks), Surgery (19 weeks), and Obstetrics & Gynaecology (14 weeks).",
+    icon: "01",
   },
   {
     category: "Clinical Training",
